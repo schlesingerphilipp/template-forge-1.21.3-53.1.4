@@ -1,0 +1,29 @@
+// For format details, see https://aka.ms/devcontainer.json. 
+{
+    "name": "Java",
+    "features": {
+     "ghcr.io/devcontainers/features/java:1": {
+        "version": "none",
+        "installGradle": "true",
+        "installMaven": "true"
+    }
+  },
+    "dockerComposeFile": [
+        "docker-compose.workspace.yml"
+    ],
+    "service": "workspace",
+    "workspaceFolder": "/home/vscode/workspace",
+    "remoteEnv": {
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "eamodio.gitlens",
+                "github.copilot",
+                "bierner.markdown-mermaid",
+                "njpwerner.autodocstring",
+                "redhat.java"
+            ]
+        }
+    }
+}
